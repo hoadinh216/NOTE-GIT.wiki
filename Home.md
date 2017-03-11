@@ -1,5 +1,6 @@
 1. Khởi tạo git: **git init**
 2. Commit: **git commit -m `noi dung`
+3. Tạo nhánh mới: git checkout -b branch_name
 ## FIX LỖI
 1. **Cannot merge binary file: path/to/file.suo**
 **git checkout** accepts a **--ours** or **--theirs** option for cases like this. So if you have a merge conflict, and you know you just want the file from the branch you are merging, you can do:
